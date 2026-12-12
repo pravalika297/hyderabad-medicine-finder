@@ -10,33 +10,219 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as AuthRouteImport } from './routes/auth'
+import { Route as DashboardRouteImport } from './routes/dashboard'
+import { Route as HowItWorksRouteImport } from './routes/how-it-works'
+import { Route as MedicinesRouteImport } from './routes/medicines'
+import { Route as PharmaciesRouteImport } from './routes/pharmacies'
+import { Route as ProfileRouteImport } from './routes/profile'
+import { Route as SavedRouteImport } from './routes/saved'
+import { Route as ScanRouteImport } from './routes/scan'
+import { Route as AdminIndexRouteImport } from './routes/admin.index'
+import { Route as AdminPharmaciesRouteImport } from './routes/admin.pharmacies'
+import { Route as AdminReportsRouteImport } from './routes/admin.reports'
+import { Route as PharmacyIndexRouteImport } from './routes/pharmacy.index'
+import { Route as PharmacyInventoryRouteImport } from './routes/pharmacy.inventory'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DashboardRoute = DashboardRouteImport.update({
+  id: '/dashboard',
+  path: '/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HowItWorksRoute = HowItWorksRouteImport.update({
+  id: '/how-it-works',
+  path: '/how-it-works',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MedicinesRoute = MedicinesRouteImport.update({
+  id: '/medicines',
+  path: '/medicines',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PharmaciesRoute = PharmaciesRouteImport.update({
+  id: '/pharmacies',
+  path: '/pharmacies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProfileRoute = ProfileRouteImport.update({
+  id: '/profile',
+  path: '/profile',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SavedRoute = SavedRouteImport.update({
+  id: '/saved',
+  path: '/saved',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ScanRoute = ScanRouteImport.update({
+  id: '/scan',
+  path: '/scan',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminIndexRoute = AdminIndexRouteImport.update({
+  id: '/admin/',
+  path: '/admin/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminPharmaciesRoute = AdminPharmaciesRouteImport.update({
+  id: '/admin/pharmacies',
+  path: '/admin/pharmacies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminReportsRoute = AdminReportsRouteImport.update({
+  id: '/admin/reports',
+  path: '/admin/reports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PharmacyIndexRoute = PharmacyIndexRouteImport.update({
+  id: '/pharmacy/',
+  path: '/pharmacy/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PharmacyInventoryRoute = PharmacyInventoryRouteImport.update({
+  id: '/pharmacy/inventory',
+  path: '/pharmacy/inventory',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/auth': typeof AuthRoute
+  '/dashboard': typeof DashboardRoute
+  '/how-it-works': typeof HowItWorksRoute
+  '/medicines': typeof MedicinesRoute
+  '/pharmacies': typeof PharmaciesRoute
+  '/profile': typeof ProfileRoute
+  '/saved': typeof SavedRoute
+  '/scan': typeof ScanRoute
+  '/admin/pharmacies': typeof AdminPharmaciesRoute
+  '/admin/reports': typeof AdminReportsRoute
+  '/pharmacy/inventory': typeof PharmacyInventoryRoute
+  '/admin/': typeof AdminIndexRoute
+  '/pharmacy/': typeof PharmacyIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/auth': typeof AuthRoute
+  '/dashboard': typeof DashboardRoute
+  '/how-it-works': typeof HowItWorksRoute
+  '/medicines': typeof MedicinesRoute
+  '/pharmacies': typeof PharmaciesRoute
+  '/profile': typeof ProfileRoute
+  '/saved': typeof SavedRoute
+  '/scan': typeof ScanRoute
+  '/admin/pharmacies': typeof AdminPharmaciesRoute
+  '/admin/reports': typeof AdminReportsRoute
+  '/pharmacy/inventory': typeof PharmacyInventoryRoute
+  '/admin': typeof AdminIndexRoute
+  '/pharmacy': typeof PharmacyIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/auth': typeof AuthRoute
+  '/dashboard': typeof DashboardRoute
+  '/how-it-works': typeof HowItWorksRoute
+  '/medicines': typeof MedicinesRoute
+  '/pharmacies': typeof PharmaciesRoute
+  '/profile': typeof ProfileRoute
+  '/saved': typeof SavedRoute
+  '/scan': typeof ScanRoute
+  '/admin/pharmacies': typeof AdminPharmaciesRoute
+  '/admin/reports': typeof AdminReportsRoute
+  '/pharmacy/inventory': typeof PharmacyInventoryRoute
+  '/admin/': typeof AdminIndexRoute
+  '/pharmacy/': typeof PharmacyIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/auth'
+    | '/dashboard'
+    | '/how-it-works'
+    | '/medicines'
+    | '/pharmacies'
+    | '/profile'
+    | '/saved'
+    | '/scan'
+    | '/admin/pharmacies'
+    | '/admin/reports'
+    | '/pharmacy/inventory'
+    | '/admin/'
+    | '/pharmacy/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/auth'
+    | '/dashboard'
+    | '/how-it-works'
+    | '/medicines'
+    | '/pharmacies'
+    | '/profile'
+    | '/saved'
+    | '/scan'
+    | '/admin/pharmacies'
+    | '/admin/reports'
+    | '/pharmacy/inventory'
+    | '/admin'
+    | '/pharmacy'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/auth'
+    | '/dashboard'
+    | '/how-it-works'
+    | '/medicines'
+    | '/pharmacies'
+    | '/profile'
+    | '/saved'
+    | '/scan'
+    | '/admin/pharmacies'
+    | '/admin/reports'
+    | '/pharmacy/inventory'
+    | '/admin/'
+    | '/pharmacy/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  AuthRoute: typeof AuthRoute
+  DashboardRoute: typeof DashboardRoute
+  HowItWorksRoute: typeof HowItWorksRoute
+  MedicinesRoute: typeof MedicinesRoute
+  PharmaciesRoute: typeof PharmaciesRoute
+  ProfileRoute: typeof ProfileRoute
+  SavedRoute: typeof SavedRoute
+  ScanRoute: typeof ScanRoute
+  AdminPharmaciesRoute: typeof AdminPharmaciesRoute
+  AdminReportsRoute: typeof AdminReportsRoute
+  PharmacyInventoryRoute: typeof PharmacyInventoryRoute
+  AdminIndexRoute: typeof AdminIndexRoute
+  PharmacyIndexRoute: typeof PharmacyIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +234,123 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dashboard': {
+      id: '/dashboard'
+      path: '/dashboard'
+      fullPath: '/dashboard'
+      preLoaderRoute: typeof DashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/how-it-works': {
+      id: '/how-it-works'
+      path: '/how-it-works'
+      fullPath: '/how-it-works'
+      preLoaderRoute: typeof HowItWorksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medicines': {
+      id: '/medicines'
+      path: '/medicines'
+      fullPath: '/medicines'
+      preLoaderRoute: typeof MedicinesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pharmacies': {
+      id: '/pharmacies'
+      path: '/pharmacies'
+      fullPath: '/pharmacies'
+      preLoaderRoute: typeof PharmaciesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/profile': {
+      id: '/profile'
+      path: '/profile'
+      fullPath: '/profile'
+      preLoaderRoute: typeof ProfileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/saved': {
+      id: '/saved'
+      path: '/saved'
+      fullPath: '/saved'
+      preLoaderRoute: typeof SavedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/scan': {
+      id: '/scan'
+      path: '/scan'
+      fullPath: '/scan'
+      preLoaderRoute: typeof ScanRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/': {
+      id: '/admin/'
+      path: '/admin'
+      fullPath: '/admin/'
+      preLoaderRoute: typeof AdminIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/pharmacies': {
+      id: '/admin/pharmacies'
+      path: '/admin/pharmacies'
+      fullPath: '/admin/pharmacies'
+      preLoaderRoute: typeof AdminPharmaciesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/reports': {
+      id: '/admin/reports'
+      path: '/admin/reports'
+      fullPath: '/admin/reports'
+      preLoaderRoute: typeof AdminReportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pharmacy/': {
+      id: '/pharmacy/'
+      path: '/pharmacy'
+      fullPath: '/pharmacy/'
+      preLoaderRoute: typeof PharmacyIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pharmacy/inventory': {
+      id: '/pharmacy/inventory'
+      path: '/pharmacy/inventory'
+      fullPath: '/pharmacy/inventory'
+      preLoaderRoute: typeof PharmacyInventoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  AuthRoute: AuthRoute,
+  DashboardRoute: DashboardRoute,
+  HowItWorksRoute: HowItWorksRoute,
+  MedicinesRoute: MedicinesRoute,
+  PharmaciesRoute: PharmaciesRoute,
+  ProfileRoute: ProfileRoute,
+  SavedRoute: SavedRoute,
+  ScanRoute: ScanRoute,
+  AdminPharmaciesRoute: AdminPharmaciesRoute,
+  AdminReportsRoute: AdminReportsRoute,
+  PharmacyInventoryRoute: PharmacyInventoryRoute,
+  AdminIndexRoute: AdminIndexRoute,
+  PharmacyIndexRoute: PharmacyIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

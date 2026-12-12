@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Availability, matching, forecast and CSV rules are pure functions in src/lib (domain.ts, matching.ts, analytics.ts, csv.ts) with tests in src/test/rules.test.ts; pages call them, never re-implement them. Why: the safety rules must stay in one tested place.
+- Medicines are only ever matched against the `medicines` table; AI output is used for reading text, never as a source of medicine details. Why: no invented medicine data.
+- Prescription files are passed to the AI reader and never stored; only the reading is saved. Why: patient privacy.
+- Public reads go through createPublicClient (src/lib/supabase-public.server.ts) in server functions; signed-in data uses the browser client under RLS. Why: access is enforced by database rules.
+- Roles live in user_roles and are checked with has_role(); pharmacy ownership is pharmacies.owner_id. Why: no role data on profiles.
